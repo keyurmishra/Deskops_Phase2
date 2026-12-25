@@ -11,7 +11,8 @@
     "test:integration": "tsx scripts/run-integration-tests.ts",
     "bootstrap:admin": "tsx src/scripts/bootstrap-admin.ts",
     "dev": "tsx watch src/index.ts",
-    "worker:attachments": "node dist/workers/attachments.js"
+    "worker:attachments": "node dist/workers/attachments.js",
+    "worker:sla": "node dist/workers/sla.js"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.750.0",
